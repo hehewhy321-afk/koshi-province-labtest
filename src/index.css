@@ -1,0 +1,253 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Lab Test Management System - Medical Modern Design System */
+
+@layer base {
+  :root {
+    /* Medical teal/green palette */
+    --background: 40 33% 98%;
+    --foreground: 160 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 25% 15%;
+
+    --primary: 158 64% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 45 60% 94%;
+    --secondary-foreground: 160 25% 20%;
+
+    --muted: 45 30% 96%;
+    --muted-foreground: 160 10% 45%;
+
+    --accent: 158 45% 90%;
+    --accent-foreground: 158 64% 25%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 45 20% 88%;
+    --input: 45 20% 88%;
+    --ring: 158 64% 35%;
+
+    --radius: 0.75rem;
+
+    /* Sidebar colors */
+    --sidebar-background: 158 25% 97%;
+    --sidebar-foreground: 160 25% 25%;
+    --sidebar-primary: 158 64% 35%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 158 45% 92%;
+    --sidebar-accent-foreground: 158 64% 25%;
+    --sidebar-border: 158 15% 88%;
+    --sidebar-ring: 158 64% 35%;
+
+    /* Custom medical colors */
+    --medical-teal: 158 64% 35%;
+    --medical-teal-light: 158 45% 90%;
+    --medical-cream: 45 60% 94%;
+    --medical-yellow: 45 90% 65%;
+    --medical-green-soft: 142 40% 92%;
+    
+    /* Gradients */
+    --gradient-medical: linear-gradient(135deg, hsl(158 64% 35%) 0%, hsl(142 50% 40%) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(45 60% 94%) 0%, hsl(40 50% 96%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(45 30% 98%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(160 25% 15% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(160 25% 15% / 0.08), 0 2px 4px -2px hsl(160 25% 15% / 0.05);
+    --shadow-lg: 0 10px 15px -3px hsl(160 25% 15% / 0.08), 0 4px 6px -4px hsl(160 25% 15% / 0.05);
+    --shadow-xl: 0 20px 25px -5px hsl(160 25% 15% / 0.1), 0 8px 10px -6px hsl(160 25% 15% / 0.05);
+    --shadow-card: 0 2px 8px -2px hsl(158 64% 35% / 0.08), 0 4px 16px -4px hsl(160 25% 15% / 0.06);
+    --shadow-card-hover: 0 8px 24px -4px hsl(158 64% 35% / 0.15), 0 4px 12px -2px hsl(160 25% 15% / 0.08);
+  }
+
+  .dark {
+    --background: 160 20% 8%;
+    --foreground: 45 30% 95%;
+
+    --card: 160 18% 12%;
+    --card-foreground: 45 30% 95%;
+
+    --popover: 160 18% 12%;
+    --popover-foreground: 45 30% 95%;
+
+    --primary: 158 55% 45%;
+    --primary-foreground: 160 20% 8%;
+
+    --secondary: 160 15% 18%;
+    --secondary-foreground: 45 30% 90%;
+
+    --muted: 160 15% 18%;
+    --muted-foreground: 45 15% 60%;
+
+    --accent: 158 30% 20%;
+    --accent-foreground: 158 55% 65%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 60% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 80% 55%;
+    --warning-foreground: 0 0% 0%;
+
+    --border: 160 15% 20%;
+    --input: 160 15% 20%;
+    --ring: 158 55% 45%;
+
+    --sidebar-background: 160 18% 10%;
+    --sidebar-foreground: 45 30% 90%;
+    --sidebar-primary: 158 55% 45%;
+    --sidebar-primary-foreground: 160 20% 8%;
+    --sidebar-accent: 158 25% 18%;
+    --sidebar-accent-foreground: 158 55% 65%;
+    --sidebar-border: 160 15% 18%;
+    --sidebar-ring: 158 55% 45%;
+
+    --medical-teal: 158 55% 45%;
+    --medical-teal-light: 158 30% 20%;
+    --medical-cream: 45 20% 15%;
+    --medical-yellow: 45 70% 50%;
+    --medical-green-soft: 142 25% 18%;
+
+    --gradient-medical: linear-gradient(135deg, hsl(158 55% 45%) 0%, hsl(142 45% 50%) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(160 15% 15%) 0%, hsl(160 18% 12%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(160 18% 14%) 0%, hsl(160 18% 10%) 100%);
+
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.3), 0 2px 4px -2px hsl(0 0% 0% / 0.2);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.3), 0 4px 6px -4px hsl(0 0% 0% / 0.2);
+    --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.4), 0 8px 10px -6px hsl(0 0% 0% / 0.3);
+    --shadow-card: 0 2px 8px -2px hsl(158 55% 45% / 0.1), 0 4px 16px -4px hsl(0 0% 0% / 0.3);
+    --shadow-card-hover: 0 8px 24px -4px hsl(158 55% 45% / 0.2), 0 4px 12px -2px hsl(0 0% 0% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted/50 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/20 rounded-full hover:bg-muted-foreground/30;
+  }
+}
+
+@layer utilities {
+  /* Medical gradient backgrounds */
+  .bg-gradient-medical {
+    background: var(--gradient-medical);
+  }
+
+  .bg-gradient-warm {
+    background: var(--gradient-warm);
+  }
+
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+
+  /* Medical shadows */
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  /* Glass effect */
+  .glass {
+    @apply bg-background/80 backdrop-blur-xl;
+  }
+
+  .glass-card {
+    @apply bg-card/90 backdrop-blur-lg border border-border/50;
+  }
+
+  /* Animations */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  /* Stat card accent */
+  .stat-card-accent {
+    @apply relative overflow-hidden;
+  }
+
+  .stat-card-accent::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-medical opacity-10;
+  }
+
+  /* Print styles */
+  @media print {
+    .no-print {
+      display: none !important;
+    }
+
+    .print-only {
+      display: block !important;
+    }
+
+    body {
+      @apply bg-white text-black;
+    }
+
+    .print-container {
+      @apply max-w-none p-0;
+    }
+  }
+}

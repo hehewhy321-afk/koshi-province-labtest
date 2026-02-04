@@ -1,0 +1,407 @@
+Category,Test Name,Sample Type,Collection,Reporting Time,Rate
+ENDOCRINOLOGY,Thyroid Function Test (FT3 FT4 TSH),Serum,Daily,Same Day,Rs. 600/-
+ENDOCRINOLOGY,Ferritin,Serum,Daily,Same Day,Rs. 900/-
+ENDOCRINOLOGY,ANTI CCP,Serum,Daily,Same Day,Rs. 1500/-
+ENDOCRINOLOGY,Anti TPO,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,VitaminD-25,Serum,Daily,Same Day,Rs. 1500/-
+ENDOCRINOLOGY,Vitamin B-12,Serum,Daily,Same Day,Rs. 1000/-
+ENDOCRINOLOGY,Prolactin,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,FSH,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,LH,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,CEA,Serum,Daily,Same Day,Rs. 400/-
+ENDOCRINOLOGY,CA-125,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,CA-19.9,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,PSA TOTAL,Serum,Daily,Same Day,Rs. 550/-
+ENDOCRINOLOGY,AFP,Serum,Daily,Same Day,Rs. 300/-
+ENDOCRINOLOGY,B-HCG,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,Anti SARS-COV-2 Test,Serum,Daily,Same Day,Rs. 1000/-
+ENDOCRINOLOGY,CA-15.3,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,CA 19.9,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,Cortisol,Serum,Daily,Same Day,Rs. 600/-
+ENDOCRINOLOGY,Estradiol (Oestrogen E2),Serum,Daily,Same Day,Rs. 350/-
+ENDOCRINOLOGY,Folic acid,Serum,Daily,Same Day,Rs. 900/-
+ENDOCRINOLOGY,Growth Hormone,Serum,Daily,Same Day,Rs. 600/-
+ENDOCRINOLOGY,Testosterone,Serum,Daily,Same Day,Rs. 600/-
+ENDOCRINOLOGY,Thyroglobulin,Serum,Daily,Same Day,Rs. 500/-
+ENDOCRINOLOGY,ANA Quantitative (CLIA),Serum,Daily,Same Day,Rs. 1000/-
+ENDOCRINOLOGY,Anti DS DNA,Serum,Daily,Same Day,Rs. 900/-
+ENDOCRINOLOGY,Toxoplasma IgM,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,Toxoplasma IgG,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,Rubella IgM,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,Rubella IgG,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,CMV IgM,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,CMV IgG,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,HSV I & II IgG,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,HSV I & II IgM,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,ACTH,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 1200/-
+ENDOCRINOLOGY,Total IgE,Serum,Daily,Same Day,Rs. 800/-
+ENDOCRINOLOGY,Total IgG,Serum,Daily,Same Day,Rs. 600/-
+ENDOCRINOLOGY,NT-Pro BNP,Serum,Daily,Same Day,Rs. 2000/-
+ENDOCRINOLOGY,BNP,Serum,Daily,Same Day,Rs. 2000/-
+ENDOCRINOLOGY,Syphilis IgG,Serum,Daily,THRUSDAY,Rs. 800/-
+ENDOCRINOLOGY,Syphilis IgM,Serum,Daily,THRUSDAY,Rs. 800/-
+ENDOCRINOLOGY,Torch IgG,Serum,Daily,THRUSDAY,Rs. 2500/-
+ENDOCRINOLOGY,Torch IgM,Serum,Daily,THRUSDAY,Rs. 2500/-
+ENDOCRINOLOGY,Anti Thyroglobulin Antibody,Serum,Daily,Same Day,Rs. 800/-
+ENDOCRINOLOGY,AIAH,Serum,Daily,MONDAY,Rs. 4000/-
+ENDOCRINOLOGY,HSV I IgG,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,HSV I IgM,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,HSV II IgG,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,HSV II IgM,Serum,Daily,THRUSDAY,Rs. 600/-
+ENDOCRINOLOGY,ANA/ENA Pannel,Serum,Daily,MONDAY,Rs. 1500/-
+ENDOCRINOLOGY,Insulin,Serum,Daily,Same Day,Rs. 700/-
+ENDOCRINOLOGY,PTH,Serum,Daily,Same Day,Rs. 1000/-
+ENDOCRINOLOGY,Procalcitonin,Serum,Daily,Same Day,Rs. 2000/-
+ENDOCRINOLOGY,TSH,Serum,Daily,Same Day,Rs. 350/-
+ENDOCRINOLOGY,Double Marker (Down's Syndrome),Serum,Daily,72 Hrs,Rs. 2200/-
+ENDOCRINOLOGY,Tripple Marker (Down's Syndrome),Serum,Daily,72 Hrs,Rs. 2500/-
+MICROBIOLOGY,Blood C/S,Whole Blood,Daily,72 Hrs,Rs. 200/-
+MICROBIOLOGY,Urine C/S,Urine,Daily,72 Hrs,Rs. 200/-
+MICROBIOLOGY,Sputum C/S,Sputum,Daily,72 Hrs,Rs. 200/-
+MICROBIOLOGY,Pus C/S,Pus Swab,Daily,72 Hrs,Rs. 200/-
+MICROBIOLOGY,Throat Swab C/S,Swab,Daily,72 Hrs,Rs. 200/-
+MICROBIOLOGY,Stool C/S,Stool,Daily,72 Hrs,Rs. 200/-
+MICROBIOLOGY,Body Fluid C/S,Body Fluid,Daily,72 Hrs,Rs. 200/-
+MICROBIOLOGY,Fungal C/S,Microbiological Specimen,Daily,3-4 Days,Rs. 200/-
+MICROBIOLOGY,Gram Stain,Microbiological Specimen,Daily,24 Hrs,Rs. 25/-
+MICROBIOLOGY,AFB Stain,Microbiological Specimen,Daily,24 Hrs,0
+MICROBIOLOGY,KoH Preparation,Microbiological Specimen,Daily,Same Day,Rs. 25/-
+MICROBIOLOGY,Widal Test,Serum,Daily,Same Day,Rs. 100/-
+MICROBIOLOGY,Culture and Sensitivity,Specimen for aerobic culture,Daily,72 Hrs,Rs. 200/-
+MICROBIOLOGY,Bactec For Blood Culture,Blood,Daily,48 TO 72 Hrs,Rs. 700/-
+PARASITOLOGY,Urine R/E,Urine,Daily,Same Day,Rs. 25/-
+PARASITOLOGY,Stool R/E,Stool,Daily,Same Day,Rs. 25/-
+PARASITOLOGY,Stool Occult Blood,Stool,Daily,Same Day,Rs. 25/-
+PARASITOLOGY,Reducing Sugar,Stool,Daily,Same Day,Rs. 55/-
+PARASITOLOGY,Urobilinogen,Stool,Daily,Same Day,Rs. 55/-
+PARASITOLOGY,Bence Jonce Protein,Urine,Daily,Same Day,Rs. 50 /-
+PARASITOLOGY,Urine Pregnancy Test,Urine,Daily,Same Day,Rs. 100/-
+PARASITOLOGY,Urine Pus Cell,Urine,Daily,Same Day,Rs. 25/-
+PARASITOLOGY,Urine For Parasites,Urine,Daily,Same Day,Rs. 50/-
+PARASITOLOGY,Urine for Chemical Studies,Urine,Daily,Same Day,Rs. 100/-
+SEROLOGY,RA Factor (TEST/TITRE),Serum,Daily,Same Day,Rs. 75/-
+SEROLOGY,CRP (TEST/TITRE),Serum,Daily,Same Day,Rs. 100/-
+SEROLOGY,ASO (TEST/TITRE),Serum,Daily,Same Day,Rs. 100/-
+SEROLOGY,RPR (TEST/TITRE),Serum,Daily,Same Day,Rs. 100/-
+SEROLOGY,Brucella Ab,Serum,Daily,Same Day,Rs. 100/-
+SEROLOGY,K-39 Ab,Serum,Daily,Same Day,0
+SEROLOGY,TPHA in Dilution,Serum,Daily,24 HRS,Rs. 200/-
+SEROLOGY,RDT,Serum,Daily,24 HRS,Rs. 100/-
+SEROLOGY,Blood Grouping/RH,Whole Blood,Daily,Same Day,Rs. 50/-
+SEROLOGY,H. Pylori (IgG),Serum,Daily,Same Day,Rs. 300/-
+SEROLOGY,H. Pylori Antigen (Stool),Stool,Daily,Same Day,Rs. 400/-
+SEROLOGY,Scrub Typhus Rapid,Serum,Daily,Same Day,Rs. 500/-
+SEROLOGY,Urine Pregnancy Test,Urine,Daily,Same Day,Rs. 100/-
+SEROLOGY,Leptospira (Ab),Serum,Daily,Same Day,Rs. 400/-
+SEROLOGY,Dengue Rapid,Serum,Daily,Same Day,0
+SEROLOGY,Chickenguniya,Serum,Daily,Same Day,0
+SEROLOGY,Scrub Typhus,Serum,Daily,Same Day,Rs. 500/-
+SEROLOGY,Widal,Serum,Daily,Same Day,Rs. 100/-
+SEROLOGY,India Ink,Serum,Daily,24 hrs,Rs. 25/-
+SEROLOGY,Water Bacteriology,Water,Daily,72 Hrs,Rs. 300/-
+HAEMATOLOGY,CBC,EDTA Whole Blood,Daily,Same Day,Rs. 200/-
+HAEMATOLOGY,ESR,Citrated Whole Blood,Daily,Same Day,Rs. 25/-
+HAEMATOLOGY,Platelets,EDTA Whole Blood,Daily,Same Day,Rs. 25/-
+HAEMATOLOGY,MCV,EDTA Whole Blood,Daily,Same Day,Rs. 25/-
+HAEMATOLOGY,MCH,EDTA Whole Blood,Daily,Same Day,Rs. 25/-
+HAEMATOLOGY,MCHC,EDTA Whole Blood,Daily,Same Day,Rs. 25/-
+HAEMATOLOGY,RDW,EDTA Whole Blood,Daily,Same Day,Rs. 25/-
+HAEMATOLOGY,MP Antigen RDT,EDTA Whole Blood,Daily,Same Day,0
+HAEMATOLOGY,MP (Haemoglobin),EDTA Whole Blood,Daily,24 hrs,0
+HAEMATOLOGY,Comment on PBS with CBC,EDTA Whole Blood,Daily,72 Hrs,Rs. 250/-
+HAEMATOLOGY,Reticulocyte Count,EDTA Whole Blood,Daily,Same Day,Rs. 50/-
+HAEMATOLOGY,Prothrombin Time (PT/INR),Citrated Whole Blood,Daily,Same Day,Rs. 100/-
+HAEMATOLOGY,Absolute Eosinophil Count,EDTA Whole Blood,Daily,Same Day,Rs. 50/-
+HAEMATOLOGY,Absolute Neutrophil Count,EDTA Whole Blood,Daily,Same Day,Rs. 50/-
+HAEMATOLOGY,Absolute Lymphocyte count,EDTA Whole Blood,Daily,Same Day,Rs. 50/-
+HAEMATOLOGY,Blood Grouping & Rh typing,EDTA Whole Blood,Daily,Same Day,Rs. 50
+HAEMATOLOGY,C1PD (Enzyme assay),EDTA Whole Blood,Daily,7 Days,Rs. 6000/-
+HAEMATOLOGY,HCT,EDTA Whole Blood,Daily,Same Day,Rs. 25/-
+HAEMATOLOGY,MBV,EDTA Whole Blood,Daily,Same Day,Rs. 25/-
+HAEMATOLOGY,APTT,Citrated Whole Blood,Daily,Same Day,Rs. 150/-
+HAEMATOLOGY,D-Dimer,Citrated Whole Blood,Daily,Same Day,Rs. 300/-
+HAEMATOLOGY,Factor IX,Citrated Whole Blood,Daily,24 hrs,Rs. 800/-
+HAEMATOLOGY,C3,Citrated Whole Blood,Daily,24 hrs,Rs. 700/-
+HAEMATOLOGY,C4,Citrated Whole Blood,Daily,24 hrs,Rs. 700/-
+HAEMATOLOGY,C.Peptide,Serum,Daily,24 hrs,Rs. 700/-
+HAEMATOLOGY,Factor VIII,Citrated Whole Blood,Daily,24 hrs,Rs. 800/-
+HAEMATOLOGY,Factor inhibitor screening,Citrated Whole Blood,Daily,24 hrs,Rs. 400/-
+HAEMATOLOGY,HB Electrophoresis,EDTA Whole Blood,Daily,7 Days,Rs. 800/-
+HAEMATOLOGY,Protein Electrophoresis,Serum,Daily,7 Days,Rs. 900/-
+HAEMATOLOGY,Sicking test,EDTA Whole Blood,Daily,24 hrs,Rs. 25/-
+HAEMATOLOGY,Leukemia panel,EDTA Whole Blood,Daily,2 Weeks,Rs. 8000/-
+HAEMATOLOGY,MF,EDTA Whole Blood,Daily,24 hrs,0
+HAEMATOLOGY,HbA1c,EDTA Whole Blood,Daily,Same Day,Rs. 550/-
+HAEMATOLOGY,CSF PG,CSF,Daily,24 hrs,Rs. 25/-
+HAEMATOLOGY,Blood Grouping By Gel Card,EDTA Whole Blood,Daily,24 hrs,Rs. 200/-
+HAEMATOLOGY,CSF TC,CSF,Daily,24 hrs,Rs. 25/-
+HAEMATOLOGY,Bone Marrow Study,Bone Marrow,Daily,7 Days,Rs. 150/-
+VIROLOGY,Anti HBc IgM (CLIA),Serum,Daily,Friday,Rs. 850/-
+VIROLOGY,Anti HBc (CLIA),Serum,Daily,Friday,Rs. 850/-
+VIROLOGY,Anti HBe (CLIA),Serum,Daily,Friday,Rs. 800/-
+VIROLOGY,Anti HBs (CLIA),Serum,Daily,Friday,Rs. 600/-
+VIROLOGY,Anti HCV (CLIA),Serum,Daily,Friday,RS.1050
+VIROLOGY,HBsAg (CLIA),Serum,Daily,Friday,Rs. 500/-
+VIROLOGY,HBeAg (CLIA),Serum,Daily,Daily,Rs. 650/-
+VIROLOGY,HBeAg (ELISA),Serum,Daily,Tuesday,Rs. 200/-
+VIROLOGY,HCV (ELISA),Serum,Daily,Tuesday,Rs. 200/-
+VIROLOGY,HIV (ELISA),Serum,Daily,Thursday,Rs. 200/-
+VIROLOGY,HBsAg (ELISA),Serum,Daily,Thursday,Rs. 100/-
+VIROLOGY,HCV Viral Load,Plasma,Daily,Tuesday,Rs. 4000/-
+VIROLOGY,HBV Viral load,Plasma,Daily,Monday,Rs. 4000/-
+VIROLOGY,HIV DNA PCR,Plasma,Daily,24 Hrs,Rs. 150/-
+VIROLOGY,HIV Viral Load,Plasma,Daily,1 Week,0
+VIROLOGY,CD4 Count,Whole Blood,Daily,24 Hrs,0
+VIROLOGY,HAV Rapid,Serum,Daily,Same Day,Rs. 400/-
+VIROLOGY,HEV Rapid,Serum,Daily,Same Day,Rs. 400/-
+VIROLOGY,HIV Rapid,Serum,Daily,Same Day,0
+VIROLOGY,HBsAg Rapid,Serum,Daily,Same Day,Rs. 100/-
+VIROLOGY,HCV Rapid,Serum,Daily,Same Day,Rs. 250/-
+MOLECULAR,HBV Quantitative PCR,Plasma,Daily,Tuesday,Rs. 4000/-
+MOLECULAR,HCV Quantitative PCR,Plasma,Daily,Wednesday,Rs. 4000/-
+MOLECULAR,HPV PCR,Swab in VTM,Daily,Friday,Rs. 1500/-
+MOLECULAR,HLAB27 PCR,EDTA Whole Blood,Daily,Thursday,Rs. 2500/-
+MOLECULAR,CD4 Count,EDTA Whole Blood,Daily,24 Hrs,0
+MOLECULAR,GeneXPERT HCV Quantitative PCR,Plasma,Daily,Sunday,0
+MOLECULAR,HIV Viral Load PCR,Plasma,Daily,Monday,0
+MOLECULAR,GeneXPERT TB PCR,Sputum/Body Fluids,Daily,24 Hrs,0
+MOLECULAR,SARS COV-2 PCR,Naso/Throat Swab,Daily,24 Hrs,Rs. 800/-
+MOLECULAR,Covid-19 Test Gene sequencing,Naso/Throat Swab,Daily,0,0
+MOLECULAR,SARS COV-2 (Genexpert),Naso/Throat Swab,Daily,24 Hrs,Rs. 800 /-
+MOLECULAR,Universal Flu A PCR,Naso/Throat Swab,Daily,Sunday,0
+MOLECULAR,Universal Flu B PCR,Naso/Throat Swab,Daily,Sunday,0
+MOLECULAR,Influenza Subtyping (A/H1N1 pdm),Naso/Throat Swab,Daily,0,0
+MOLECULAR,Respiratory Syncytial Virus (RSV),Naso/Throat Swab,Daily,0,0
+BIOCHEMISTRY,24 Hours Urine Protein,Urine,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,A/G Ratio,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,ADA,Body Fluid/Blood,Daily,Same Day,Rs. 300/-
+BIOCHEMISTRY,Albumin,Serum,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,Alkaline Phosphatase,Serum,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,Alpha Amylase,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,Bilirubin D,Serum,Daily,Same Day,Rs. 25/-
+BIOCHEMISTRY,Bilirubin T,Serum,Daily,Same Day,Rs. 25/-
+BIOCHEMISTRY,BUN,Serum,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,Calcium,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,Cholesterol,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,CK MB,Serum,Daily,Same Day,Rs. 200/-
+BIOCHEMISTRY,CPK,Serum,Daily,Same Day,Rs. 200/-
+BIOCHEMISTRY,Creatinine,Serum/Urine,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,CSF Analysis,CSF,Daily,24 Hrs,Rs. 375/-
+BIOCHEMISTRY,CSF ADA,CSF,Daily,Same Day,Rs. 300/-
+BIOCHEMISTRY,CSF Glucose,CSF,Daily,Same Day,Rs. 25/-
+BIOCHEMISTRY,CSF Protein,CSF,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,Fluid Albumin,Body Fluid,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,Fluid Glucose,Body Fluid,Daily,Same Day,Rs. 25/-
+BIOCHEMISTRY,Fluid Total Protein,Body Fluid,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,Gamma GT,Serum,Daily,Same Day,Rs. 150/-
+BIOCHEMISTRY,GCT,Serum,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,Globulin,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,Glucose F,Serum,Daily,Same Day,Rs. 25/-
+BIOCHEMISTRY,Glucose PP,Serum,Daily,Same Day,Rs. 25/-
+BIOCHEMISTRY,GTT,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,GTT 100 GM,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,GTT 75 GM,Serum,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,HDL,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,Iron,Serum,Daily,Same Day,Rs. 250/-
+BIOCHEMISTRY,LDH,Serum,Daily,Same Day,Rs. 200/-
+BIOCHEMISTRY,LDL,Serum,Daily,Same Day,Rs. 300/-
+BIOCHEMISTRY,LFT,Serum,Daily,Same Day,Rs. 250/-
+BIOCHEMISTRY,Lipase,Serum,Daily,Same Day,Rs. 300/-
+BIOCHEMISTRY,Lipid Profile,Serum,Daily,Same Day,Rs. 300/-
+BIOCHEMISTRY,Phosphorus,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,Magnesium,Serum,Daily,Same Day,Rs. 500/-
+BIOCHEMISTRY,Pleural Fluid ADA,Body Fluid,Daily,Same Day,Rs. 300/-
+BIOCHEMISTRY,RFT,Serum,Daily,Same Day,Rs. 400/-
+BIOCHEMISTRY,Serum ADA,Serum,Daily,Same Day,Rs. 300/-
+BIOCHEMISTRY,Serum Potassium,Serum,Daily,Same Day,Rs. 150/-
+BIOCHEMISTRY,Serum Sodium,Serum,Daily,Same Day,Rs. 150/-
+BIOCHEMISTRY,SGOT,Serum,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,SGPT,Serum,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,UIBC/TIBC (Total Iron Binding),Serum,Daily,Same Day,Rs. 200/-
+BIOCHEMISTRY,Triglyceride,Serum,Daily,Same Day,Rs. 100/-
+BIOCHEMISTRY,Troponin-I,Serum,Daily,Same Day,Rs. 600/-
+BIOCHEMISTRY,Urea,Serum/Urine,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,Uric Acid,Serum/Urine,Daily,Same Day,Rs. 50/-
+BIOCHEMISTRY,Urine PCR (SPOT/24 HR),Urine,Daily,24 Hrs,RS. 200/-
+BIOCHEMISTRY,Microalbumin,Urine,Daily,Same Day,Rs. 500/-
+BIOCHEMISTRY,Urine Osmolarity,Urine,Daily,Same Day,Rs. 375/-
+BIOCHEMISTRY,24 hr urinary Creatinine,Urine,Daily,24 Hrs,Rs. 100/-
+HISTOCYTOPATHOLOGY,Biopsy Minor,Biopsy,Sample Brought to PPHL,7 Days,Rs. 300/-
+HISTOCYTOPATHOLOGY,Biopsy Major,Biopsy,Sample Brought to PPHL,15 Days,Rs. 500/-
+HISTOCYTOPATHOLOGY,Fluid/Sputum Cytology,Sputum/Fluid,Sample Brought to PPHL,3 Days,Rs. 100/-
+HISTOCYTOPATHOLOGY,FNAC,Needle,Sample Brought to PPHL,3 Days,Rs. 300/-
+HISTOCYTOPATHOLOGY,Liquid Based Cytology,Cervical Smear,Sample Brought to PPHL,3 Days,Rs. 700/-
+HISTOCYTOPATHOLOGY,PAP Smear,Cervical Smear,Sample Brought to PPHL,3 Days,Rs. 200/-
+HISTOCOMPATIBILITY AND IMMUNOPATHOLOGY,DSA,Whole Blood + Serum,Daily,1 Week,Rs. 6500/-
+HISTOCOMPATIBILITY AND IMMUNOPATHOLOGY,PRA,Serum,Daily,1 Week,Rs. 9500/-
+HISTOCOMPATIBILITY AND IMMUNOPATHOLOGY,CDC,Whole Blood + Serum,Daily,1 Week,Rs. 5000/-
+HISTOCOMPATIBILITY AND IMMUNOPATHOLOGY,SSO HLA (PAIR),Whole Blood,Daily,1 Week,Rs. 29000/-
+HISTOCOMPATIBILITY AND IMMUNOPATHOLOGY,SSO HLA (Single),Whole Blood,Daily,1 Week,Rs. 17000/-
+HISTOCOMPATIBILITY AND IMMUNOPATHOLOGY,HLA Package,Whole Blood,Daily,1 Week,Rs. 50000/-
+PACKAGE,Premium Health Package - Urine R/E,URINE,Daily,Same Day,Rs. 25/-
+PACKAGE,Premium Health Package - RFT,SERUM,Daily,Same Day,Rs. 400/-
+PACKAGE,Premium Health Package - LIPID PROFILE,SERUM,Daily,Same Day,Rs. 300/-
+PACKAGE,Premium Health Package - CBC,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 200/-
+PACKAGE,Premium Health Package - ESR,CITRATED WHOLE BLOOD,Daily,Same Day,Rs. 25/-
+PACKAGE,Premium Health Package - Serum Iron,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Premium Health Package - URIC ACID,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Premium Health Package - GLUCOSE F,SERUM,Daily,Same Day,Rs. 25/-
+PACKAGE,Premium Health Package - LFT,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Premium Health Package - CALCIUM,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Premium Health Package - FREE T4,SERUM,Daily,Same Day,Rs. 400/-
+PACKAGE,Premium Health Package - TOTAL,,,Total,Rs. 2225/-
+PACKAGE,Basic Health Package - GLUCOSE F,SERUM,Daily,Same Day,Rs. 25/-
+PACKAGE,Basic Health Package - CALCIUM,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Basic Health Package - ESR,CITRATED WHOLE BLOOD,Daily,Same Day,Rs. 25/-
+PACKAGE,Basic Health Package - TSH,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Basic Health Package - BILIRUBIN T,SERUM,Daily,Same Day,Rs. 25/-
+PACKAGE,Basic Health Package - BILIRUBIN D,SERUM,Daily,Same Day,Rs. 25/-
+PACKAGE,Basic Health Package - SGPT,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Basic Health Package - CHOLESTEROL,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Basic Health Package - TRIGLYCERIDE,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Basic Health Package - CREATININE,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Basic Health Package - TOTAL AMOUNT,,,Total,Rs. 850/-
+PACKAGE,Antenatal Package - HB ELECTROPHORESIS,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 800/-
+PACKAGE,Antenatal Package - URINE R/E,URINE,Daily,Same Day,Rs. 25/-
+PACKAGE,Antenatal Package - HCV RAPID,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Antenatal Package - TSH,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Antenatal Package - HBsAg RAPID,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Antenatal Package - HIV RAPID,SERUM,Daily,Same Day,0
+PACKAGE,Antenatal Package - BLOOD GROUPING,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 50/-
+PACKAGE,Antenatal Package - URINE,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Antenatal Package - Haemoglobin,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 25/-
+PACKAGE,Antenatal Package - TOTAL AMOUNT,,,Total,Rs. 1550/-
+PACKAGE,Mega Diabetes Package - GLUCOSE F/PP,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Mega Diabetes Package - LFT,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Mega Diabetes Package - URINE R/E,URINE,Daily,Same Day,Rs. 25/-
+PACKAGE,Mega Diabetes Package - HbA1C,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 550/-
+PACKAGE,Mega Diabetes Package - MICROALBUMIN,SERUM,Daily,Same Day,Rs. 500/-
+PACKAGE,Mega Diabetes Package - LIPID PROFILE,SERUM,Daily,Same Day,Rs. 300/-
+PACKAGE,Mega Diabetes Package - CBC,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 800/-
+PACKAGE,Mega Diabetes Package - TOTAL AMOUNT,,,Total,Rs. 2475/-
+PACKAGE,Mini Diabetes Package - GLUCOSE F,SERUM,Daily,Same Day,Rs. 25/-
+PACKAGE,Mini Diabetes Package - RFT,SERUM,Daily,Same Day,Rs. 400/-
+PACKAGE,Mini Diabetes Package - URINE R/E,URINE,Daily,Same Day,Rs. 25/-
+PACKAGE,Mini Diabetes Package - HbA1C,SERUM,Daily,Same Day,Rs. 550/-
+PACKAGE,Mini Diabetes Package - MICROALBUMIN,SERUM,Daily,Same Day,Rs. 500/-
+PACKAGE,Mini Diabetes Package - TOTAL AMOUNT,,,Total,Rs. 1500/-
+PACKAGE,Alternative Package - GLUCOSE F,SERUM,Daily,Same Day,Rs. 25/-
+PACKAGE,Alternative Package - RFT,SERUM,Daily,Same Day,Rs. 400/-
+PACKAGE,Alternative Package - URINE R/E,URINE,Daily,Same Day,Rs. 25/-
+PACKAGE,Alternative Package - HB ELECTROPHORESIS,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 800/-
+PACKAGE,Alternative Package - HCV RAPID,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Alternative Package - HBsAg RAPID,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Alternative Package - HIV RAPID,SERUM,Daily,Same Day,Rs. 200/-
+PACKAGE,Alternative Package - CBC,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 200/-
+PACKAGE,Alternative Package - LFT,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Alternative Package - LIPID PROFILE,SERUM,Daily,Same Day,Rs. 300/-
+PACKAGE,Alternative Package - LFT,SERUM,Daily,Same Day,Rs. 600/-
+PACKAGE,Alternative Package - TOTAL AMOUNT,,,Total,Rs. 3275/-
+PACKAGE,Cardiac Profile - CPK,SERUM,Daily,Same Day,Rs. 200/-
+PACKAGE,Cardiac Profile - CK MB,SERUM,Daily,Same Day,Rs. 200/-
+PACKAGE,Cardiac Profile - SGOT,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Cardiac Profile - TROPONIN,SERUM,Daily,Same Day,Rs. 600/-
+PACKAGE,Cardiac Profile - LDH,SERUM,Daily,Same Day,Rs. 200/-
+PACKAGE,Cardiac Profile - TOTAL AMOUNT,,,Total,Rs. 1250/-
+PACKAGE,Obesity Profile - GLUCOSE,SERUM,Daily,Same Day,Rs. 25/-
+PACKAGE,Obesity Profile - TFT,SERUM,Daily,Same Day,Rs. 600/-
+PACKAGE,Obesity Profile - LIPID PROFILE,SERUM,Daily,Same Day,Rs. 300/-
+PACKAGE,Obesity Profile - CREATININE,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Obesity Profile - URIC ACID,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Obesity Profile - CORTISOL,SERUM,Daily,Same Day,Rs. 600/-
+PACKAGE,Obesity Profile - TOTAL AMOUNT,,,Total,Rs. 1625/-
+PACKAGE,Mini Bone & Joint Package - CBC,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 200/-
+PACKAGE,Mini Bone & Joint Package - ESR,CITRATED WHOLE BLOOD,Daily,Same Day,Rs. 25/-
+PACKAGE,Mini Bone & Joint Package - ALP,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Mini Bone & Joint Package - RA,SERUM,Daily,Same Day,Rs. 75/-
+PACKAGE,Mini Bone & Joint Package - CRP,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Mini Bone & Joint Package - URIC ACID,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Mini Bone & Joint Package - CALCIUM,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Mini Bone & Joint Package - TOTAL AMOUNT,,,Total,Rs. 600/-
+PACKAGE,Neuro Panel - CARCINOEMBRYONIC,SERUM,Daily,Same Day,Rs. 400/-
+PACKAGE,Neuro Panel - LFTO PROTEIN,SERUM,Daily,Same Day,Rs. 300/-
+PACKAGE,Neuro Panel - B-HCG,SERUM,Daily,Same Day,Rs. 500/-
+PACKAGE,Neuro Panel - LDH,SERUM,Daily,Same Day,Rs. 200/-
+PACKAGE,Neuro Panel - ALKALINE,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Neuro Panel - TOTAL AMOUNT,,,Total,Rs. 1450/-
+PACKAGE,Child Health Checkup Package - CBC,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 200/-
+PACKAGE,Child Health Checkup Package - ESR,CITRATED WHOLE,Daily,Same Day,Rs. 25/-
+PACKAGE,Child Health Checkup Package - Calcium,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Child Health Checkup Package - Phosphorous,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Child Health Checkup Package - Blood Grouping,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 25/-
+PACKAGE,Child Health Checkup Package - LFT,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Child Health Checkup Package - RFT,SERUM,Daily,Same Day,Rs. 400/-
+PACKAGE,Child Health Checkup Package - Creatinine,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Child Health Checkup Package - Thyroid Stimulating,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Child Health Checkup Package - Growth Hormone,SERUM,Daily,Same Day,Rs. 600/-
+PACKAGE,Child Health Checkup Package - Stool R/E,STOOL,Daily,Same Day,Rs. 25/-
+PACKAGE,Child Health Checkup Package - Urine R/E,URINE,Daily,Same Day,Rs. 25/-
+PACKAGE,Child Health Checkup Package - TOTAL AMOUNT,,,Total,Rs. 1700/-
+PACKAGE,Anaemia Panel - CBC WITH PBS,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 250/-
+PACKAGE,Anaemia Panel - IRON,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Anaemia Panel - TIBC,SERUM,Daily,Same Day,Rs. 200/-
+PACKAGE,Anaemia Panel - FERRITIN,SERUM,Daily,Same Day,Rs. 900/-
+PACKAGE,Anaemia Panel - VITAMIN B12,SERUM,Daily,Same Day,Rs. 1000/-
+PACKAGE,Anaemia Panel - FOLIC ACID,SERUM,Daily,Same Day,Rs. 900/-
+PACKAGE,Anaemia Panel - TOTAL AMOUNT,,,Total,Rs. 3500/-
+PACKAGE,Infectious Marker - (RPRVDRL),SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Infectious Marker - HIV I & II ANTIBODY,SERUM,Daily,Same Day,0
+PACKAGE,Infectious Marker - HBsAg,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Infectious Marker - HCV Antibody,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Infectious Marker - H. pylori Antigen,SERUM,Daily,Same Day,Rs. 400/-
+PACKAGE,Infectious Marker - TOTAL AMOUNT,,,Total,Rs. 800/-
+PACKAGE,Iron/Vitamins - IRON,SERUM,Daily,Same Day,Rs. 250/-
+PACKAGE,Iron/Vitamins - TIBC,SERUM,Daily,Same Day,Rs. 200/-
+PACKAGE,Iron/Vitamins - FERRITIN,SERUM,Daily,Same Day,Rs. 900/-
+PACKAGE,Iron/Vitamins - VITAMIN B12,SERUM,Daily,Same Day,Rs. 1000/-
+PACKAGE,Iron/Vitamins - VITAMIN D TOTAL,SERUM,Daily,Same Day,Rs. 1500/-
+PACKAGE,Iron/Vitamins - TOTAL AMOUNT,,,Total,Rs. 3850/-
+PACKAGE,Gout Panel - URIC ACID,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Gout Panel - LIPID PROFILE,SERUM,Daily,Same Day,Rs. 300/-
+PACKAGE,Gout Panel - RFT,SERUM,Daily,Same Day,Rs. 400/-
+PACKAGE,Gout Panel - GLUCOSE,SERUM,Daily,Same Day,Rs. 25/-
+PACKAGE,Gout Panel - MICROALBUMIN,URINE,Daily,Same Day,Rs. 550/-
+PACKAGE,Gout Panel - TOTAL AMOUNT,,,Total,Rs. 1575/-
+PACKAGE,Arthritis Panel - ESR,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Arthritis Panel - URIC ACID,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Arthritis Panel - RA FACTOR,SERUM,Daily,Same Day,Rs. 75/-
+PACKAGE,Arthritis Panel - CRP,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Arthritis Panel - ANA,SERUM,Daily,Same Day,Rs. 1000/-
+PACKAGE,Arthritis Panel - TOTAL AMOUNT,,,Total,Rs. 1275/-
+PACKAGE,Fever Panel - CBC,SERUM,Daily,Same Day,Rs. 200/-
+PACKAGE,Fever Panel - ESR,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Fever Panel - Typhoid IgG/IgM,SERUM,Daily,Same Day,Rs. 400/-
+PACKAGE,Fever Panel - MP,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Fever Panel - BLOOD CULTURE,SERUM,Daily,Same Day,Rs. 200/-
+PACKAGE,Fever Panel - URINE R/E,URINE,Daily,Same Day,Rs. 100/-
+PACKAGE,Fever Panel - URINE CULTURE,URINE,Daily,Same Day,Rs. 200/-
+PACKAGE,Fever Panel - TOTAL AMOUNT,,,Total,Rs. 1175/-
+PACKAGE,Opti Profile - UREA,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Opti Profile - CREATININE,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Opti Profile - SODIUM,SERUM,Daily,Same Day,Rs. 150/-
+PACKAGE,Opti Profile - POTASSIUM,SERUM,Daily,Same Day,Rs. 150/-
+PACKAGE,Opti Profile - URIC ACID,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Opti Profile - CALCIUM,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Opti Profile - PHOSPHOROUS,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Opti Profile - PROTEIN,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Opti Profile - URINE R/E,URINE,Daily,Same Day,Rs. 25/-
+PACKAGE,Opti Profile - TOTAL AMOUNT,,,Total,Rs. 725/-
+PACKAGE,Bone & Joint Package - CBC,EDTA WHOLE BLOOD,Daily,Same Day,Rs. 200/-
+PACKAGE,Bone & Joint Package - ESR,CITRATED WHOLE BLOOD,Daily,Same Day,Rs. 25/-
+PACKAGE,Bone & Joint Package - ALP,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Bone & Joint Package - RA,SERUM,Daily,Same Day,Rs. 75/-
+PACKAGE,Bone & Joint Package - CRP,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Bone & Joint Package - URIC ACID,SERUM,Daily,Same Day,Rs. 100/-
+PACKAGE,Bone & Joint Package - CALCIUM,SERUM,Daily,Same Day,Rs. 50/-
+PACKAGE,Bone & Joint Package - VITAMIN D,SERUM,Daily,Same Day,Rs. 1500/-
+PACKAGE,Bone & Joint Package - TOTAL AMOUNT,,,Total,Rs. 2100/-
+FREE_TESTS,Dengue Rapid Test,,,100.00%,
+FREE_TESTS,Malaria Antigen/MPRDT,,,100.00%,
+FREE_TESTS,Kala-azar/Leishmania Ab,,,100.00%,
+FREE_TESTS,Malaria Thick-Thin Smear,,,100.00%,
+FREE_TESTS,Sputum AFB,,,100.00%,
+FREE_TESTS,Chickenguniya,,,100.00%,
+FREE_TESTS,HIV Rapid Test,,,100.00%,
+FREE_TESTS,TB Genexpert,,,100.00%,
+FREE_TESTS,CD4 Count,,,100.00%,
+FREE_TESTS,HIV Viral Load,,,100.00%,
