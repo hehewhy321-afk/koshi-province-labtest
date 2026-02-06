@@ -152,7 +152,29 @@ export function useCreatePackage() {
 
       return packageData;
     },
-    onSuccess: () => {
+    onMutate: async (newPackage) => {
+      await queryClient.cancelQueries({ queryKey: ['packages'] });
+      await queryClient.cancelQueries({ queryKey: ['all-packages'] });
+      const previousPackages = queryClient.getQueryData<TestPackage[]>(['packages']);
+      const previousAllPackages = queryClient.getQueryData<TestPackage[]>(['all-packages']);
+
+      const optimisticPackage = {
+        ...newPackage,
+        id: Math.random().toString(),
+        is_active: true,
+        created_at: new Date().toISOString(),
+      } as TestPackage;
+
+      queryClient.setQueryData(['packages'], (old: TestPackage[] | undefined) => [...(old || []), optimisticPackage]);
+      queryClient.setQueryData(['all-packages'], (old: TestPackage[] | undefined) => [optimisticPackage, ...(old || [])]);
+
+      return { previousPackages, previousAllPackages };
+    },
+    onError: (err, newPackage, context: any) => {
+      if (context?.previousPackages) queryClient.setQueryData(['packages'], context.previousPackages);
+      if (context?.previousAllPackages) queryClient.setQueryData(['all-packages'], context.previousAllPackages);
+    },
+    onSettled: () => {
       queryClient.invalidateQueries({ queryKey: ['packages'] });
       queryClient.invalidateQueries({ queryKey: ['all-packages'] });
     },
@@ -216,7 +238,24 @@ export function useUpdatePackage() {
 
       return packageData;
     },
-    onSuccess: () => {
+    onMutate: async (updatedPackage) => {
+      await queryClient.cancelQueries({ queryKey: ['packages'] });
+      await queryClient.cancelQueries({ queryKey: ['all-packages'] });
+      const previousPackages = queryClient.getQueryData<TestPackage[]>(['packages']);
+      const previousAllPackages = queryClient.getQueryData<TestPackage[]>(['all-packages']);
+
+      const updateFn = (old: TestPackage[] | undefined) => old?.map(p => p.id === updatedPackage.id ? { ...p, ...updatedPackage } as TestPackage : p);
+
+      queryClient.setQueryData(['packages'], updateFn);
+      queryClient.setQueryData(['all-packages'], updateFn);
+
+      return { previousPackages, previousAllPackages };
+    },
+    onError: (err, updatedPackage, context: any) => {
+      if (context?.previousPackages) queryClient.setQueryData(['packages'], context.previousPackages);
+      if (context?.previousAllPackages) queryClient.setQueryData(['all-packages'], context.previousAllPackages);
+    },
+    onSettled: () => {
       queryClient.invalidateQueries({ queryKey: ['packages'] });
       queryClient.invalidateQueries({ queryKey: ['all-packages'] });
     },
@@ -235,7 +274,24 @@ export function useDeletePackage() {
 
       if (error) throw error;
     },
-    onSuccess: () => {
+    onMutate: async (id) => {
+      await queryClient.cancelQueries({ queryKey: ['packages'] });
+      await queryClient.cancelQueries({ queryKey: ['all-packages'] });
+      const previousPackages = queryClient.getQueryData<TestPackage[]>(['packages']);
+      const previousAllPackages = queryClient.getQueryData<TestPackage[]>(['all-packages']);
+
+      const filterFn = (old: TestPackage[] | undefined) => old?.filter(p => p.id !== id);
+
+      queryClient.setQueryData(['packages'], filterFn);
+      queryClient.setQueryData(['all-packages'], filterFn);
+
+      return { previousPackages, previousAllPackages };
+    },
+    onError: (err, id, context: any) => {
+      if (context?.previousPackages) queryClient.setQueryData(['packages'], context.previousPackages);
+      if (context?.previousAllPackages) queryClient.setQueryData(['all-packages'], context.previousAllPackages);
+    },
+    onSettled: () => {
       queryClient.invalidateQueries({ queryKey: ['packages'] });
       queryClient.invalidateQueries({ queryKey: ['all-packages'] });
     },

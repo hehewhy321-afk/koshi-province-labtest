@@ -45,7 +45,24 @@ export function useCreateLabTest() {
       if (error) throw error;
       return data;
     },
-    onSuccess: () => {
+    onMutate: async (newTest) => {
+      await queryClient.cancelQueries({ queryKey: ['lab-tests'] });
+      await queryClient.cancelQueries({ queryKey: ['all-lab-tests'] });
+      const previousTests = queryClient.getQueryData<LabTest[]>(['lab-tests']);
+      const previousAllTests = queryClient.getQueryData<LabTest[]>(['all-lab-tests']);
+
+      const optimisticTest = { ...newTest, id: Math.random().toString(), is_active: true } as LabTest;
+
+      queryClient.setQueryData(['lab-tests'], (old: LabTest[] | undefined) => [...(old || []), optimisticTest]);
+      queryClient.setQueryData(['all-lab-tests'], (old: LabTest[] | undefined) => [...(old || []), optimisticTest]);
+
+      return { previousTests, previousAllTests };
+    },
+    onError: (err, newTest, context: any) => {
+      if (context?.previousTests) queryClient.setQueryData(['lab-tests'], context.previousTests);
+      if (context?.previousAllTests) queryClient.setQueryData(['all-lab-tests'], context.previousAllTests);
+    },
+    onSettled: () => {
       queryClient.invalidateQueries({ queryKey: ['lab-tests'] });
       queryClient.invalidateQueries({ queryKey: ['all-lab-tests'] });
     },
@@ -61,7 +78,24 @@ export function useUpdateLabTest() {
       if (error) throw error;
       return data;
     },
-    onSuccess: () => {
+    onMutate: async (updatedTest) => {
+      await queryClient.cancelQueries({ queryKey: ['lab-tests'] });
+      await queryClient.cancelQueries({ queryKey: ['all-lab-tests'] });
+      const previousTests = queryClient.getQueryData<LabTest[]>(['lab-tests']);
+      const previousAllTests = queryClient.getQueryData<LabTest[]>(['all-lab-tests']);
+
+      const updateFn = (old: LabTest[] | undefined) => old?.map(t => t.id === updatedTest.id ? { ...t, ...updatedTest } as LabTest : t);
+
+      queryClient.setQueryData(['lab-tests'], updateFn);
+      queryClient.setQueryData(['all-lab-tests'], updateFn);
+
+      return { previousTests, previousAllTests };
+    },
+    onError: (err, updatedTest, context: any) => {
+      if (context?.previousTests) queryClient.setQueryData(['lab-tests'], context.previousTests);
+      if (context?.previousAllTests) queryClient.setQueryData(['all-lab-tests'], context.previousAllTests);
+    },
+    onSettled: () => {
       queryClient.invalidateQueries({ queryKey: ['lab-tests'] });
       queryClient.invalidateQueries({ queryKey: ['all-lab-tests'] });
     },
@@ -76,7 +110,24 @@ export function useDeleteLabTest() {
       const { error } = await supabase.from('lab_tests').delete().eq('id', id);
       if (error) throw error;
     },
-    onSuccess: () => {
+    onMutate: async (id) => {
+      await queryClient.cancelQueries({ queryKey: ['lab-tests'] });
+      await queryClient.cancelQueries({ queryKey: ['all-lab-tests'] });
+      const previousTests = queryClient.getQueryData<LabTest[]>(['lab-tests']);
+      const previousAllTests = queryClient.getQueryData<LabTest[]>(['all-lab-tests']);
+
+      const filterFn = (old: LabTest[] | undefined) => old?.filter(t => t.id !== id);
+
+      queryClient.setQueryData(['lab-tests'], filterFn);
+      queryClient.setQueryData(['all-lab-tests'], filterFn);
+
+      return { previousTests, previousAllTests };
+    },
+    onError: (err, id, context: any) => {
+      if (context?.previousTests) queryClient.setQueryData(['lab-tests'], context.previousTests);
+      if (context?.previousAllTests) queryClient.setQueryData(['all-lab-tests'], context.previousAllTests);
+    },
+    onSettled: () => {
       queryClient.invalidateQueries({ queryKey: ['lab-tests'] });
       queryClient.invalidateQueries({ queryKey: ['all-lab-tests'] });
     },

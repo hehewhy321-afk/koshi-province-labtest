@@ -24,7 +24,14 @@ import Analytics from "./pages/admin/Analytics";
 import Settings from "./pages/admin/Settings";
 import NotFound from "./pages/NotFound";
 
+import { useRealtimeSync } from "@/hooks/useRealtimeSync";
+
 const queryClient = new QueryClient();
+
+const RealtimeSync = () => {
+  useRealtimeSync();
+  return null;
+};
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
@@ -33,6 +40,7 @@ const App = () => (
         <CartProvider>
           <NotificationProvider>
             <TooltipProvider>
+              <RealtimeSync />
               <Toaster />
               <Sonner />
               <BrowserRouter>

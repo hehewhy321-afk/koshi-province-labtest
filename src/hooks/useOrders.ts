@@ -139,7 +139,30 @@ export function useCreateOrder() {
 
       return order;
     },
-    onSuccess: () => {
+    onMutate: async (newOrder) => {
+      await queryClient.cancelQueries({ queryKey: ['orders'] });
+      await queryClient.cancelQueries({ queryKey: ['all-orders'] });
+      const previousOrders = queryClient.getQueryData(['orders', user?.id]);
+      const previousAllOrders = queryClient.getQueryData(['all-orders']);
+
+      const optimisticOrder = {
+        ...newOrder,
+        id: Math.random().toString(),
+        user_id: user?.id || null,
+        status: 'pending',
+        created_at: new Date().toISOString(),
+      };
+
+      queryClient.setQueryData(['orders', user?.id], (old: any) => [optimisticOrder, ...(old || [])]);
+      queryClient.setQueryData(['all-orders'], (old: any) => [optimisticOrder, ...(old || [])]);
+
+      return { previousOrders, previousAllOrders };
+    },
+    onError: (err, newOrder, context: any) => {
+      if (context?.previousOrders) queryClient.setQueryData(['orders', user?.id], context.previousOrders);
+      if (context?.previousAllOrders) queryClient.setQueryData(['all-orders'], context.previousAllOrders);
+    },
+    onSettled: () => {
       queryClient.invalidateQueries({ queryKey: ['orders'] });
       queryClient.invalidateQueries({ queryKey: ['all-orders'] });
     },
